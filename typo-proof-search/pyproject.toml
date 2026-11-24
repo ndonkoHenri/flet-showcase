@@ -1,0 +1,16 @@
+[project]
+name = "typo-proof-search"
+version = "1.0.0"
+description = "Search 10,000 contacts with typos and still find the right person, ranked by rapidfuzz."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.2",
+    "rapidfuzz==3.14.5"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Typo-proof search"
