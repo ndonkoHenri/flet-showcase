@@ -65,6 +65,7 @@ running and links to the docs for everything it uses.
 | <img src=".media/spin-the-wheel/thumb.png" width="120" alt="">       | [Spin the wheel](spin-the-wheel)                    | An animated wheel of names, with ticks made in Python with NumPy        |
 | <img src=".media/spirograph/thumb.png" width="120" alt="">           | [Spirograph](spirograph)                            | A glowing spirograph drawn with NumPy; sliders, colors and stacking     |
 | <img src=".media/sticker-gestures/thumb.png" width="120" alt="">     | [Sticker gestures](sticker-gestures)                | Drag, pinch and twist stickers with one scale handler                   |
+| <img src=".media/stopwatch/thumb.png" width="120" alt="">            | [Stopwatch](stopwatch)                              | A stopwatch with laps, its fastest and slowest lap in color             |
 | <img src=".media/swipe-to-dismiss/thumb.png" width="120" alt="">     | [Swipe to dismiss](swipe-to-dismiss)                | Swipe emails away to archive or delete them, with undo                  |
 | <img src=".media/text-to-speech/thumb.png" width="120" alt="">       | [Text to speech](text-to-speech)                    | Make the phone talk from Python with pyjnius and pyobjus                |
 | <img src=".media/tilt-game/thumb.png" width="120" alt="">            | [Tilt game](tilt-game)                              | Tilt the phone to roll a ball over the stars; arrow keys on desktop     |
