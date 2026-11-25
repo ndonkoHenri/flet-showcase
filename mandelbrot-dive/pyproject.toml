@@ -1,0 +1,17 @@
+[project]
+name = "mandelbrot-dive"
+version = "1.0.0"
+description = "Tap to dive into the Mandelbrot set, with every view drawn by NumPy and Pillow."
+requires-python = ">=3.11"
+dependencies = [
+    "flet==1.1.2",
+    "numpy==2.4.6",
+    "pillow==12.2.0"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Mandelbrot dive"
