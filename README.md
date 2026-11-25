@@ -47,6 +47,7 @@ running and links to the docs for everything it uses.
 | <img src=".media/save-and-open-files/thumb.png" width="120" alt="">  | [Save and open files](save-and-open-files)          | Write, list, open and delete files in the app's folder; import, export  |
 | <img src=".media/document-scanner/thumb.png" width="120" alt="">     | [Scan a document](document-scanner)                 | Find a page in a photo, pull it flat and clean it with OpenCV           |
 | <img src=".media/search-bar/thumb.png" width="120" alt="">           | [Search bar](search-bar)                            | A SearchBar whose suggestions filter as you type, with recent searches  |
+| <img src=".media/share-sheet/thumb.png" width="120" alt="">          | [Share sheet](share-sheet)                          | Open the native share sheet with text, a link or a generated file       |
 | <img src=".media/shimmer-loading/thumb.png" width="120" alt="">      | [Shimmer loading](shimmer-loading)                  | Shimmering placeholders while a feed loads, then the real cards fade in |
 | <img src=".media/speed-dial/thumb.png" width="120" alt="">           | [Speed dial](speed-dial)                            | A + button that fans out into labeled actions, with a staggered motion  |
 | <img src=".media/spin-the-wheel/thumb.png" width="120" alt="">       | [Spin the wheel](spin-the-wheel)                    | An animated wheel of names, with ticks made in Python with NumPy        |
