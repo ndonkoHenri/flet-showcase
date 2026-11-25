@@ -1,0 +1,20 @@
+[project]
+name = "native-apis"
+version = "1.0.0"
+description = "Read the phone's model, system version and battery from Python with pyjnius (Android) and pyobjus (iOS)."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.2",
+    "pyjnius==1.7.0; platform_system == 'Android'",
+    "pyobjus==1.2.4; platform_system == 'iOS'"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Native info"
+
+[tool.flet.android.permission]
+"android.permission.VIBRATE" = true
