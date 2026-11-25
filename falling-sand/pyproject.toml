@@ -1,0 +1,17 @@
+[project]
+name = "falling-sand"
+version = "1.0.0"
+description = "Pour rainbow sand that falls and piles up, a NumPy cellular automaton shown as one image."
+requires-python = ">=3.11"
+dependencies = [
+    "flet==1.1.2",
+    "numpy==2.4.6",
+    "pillow==12.2.0"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Falling sand"

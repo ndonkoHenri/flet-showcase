@@ -28,6 +28,7 @@ running and links to the docs for everything it uses.
 | <img src=".media/drum-pad/thumb.png" width="120" alt="">             | [Drum pad](drum-pad)                                | Eight drum sounds made with NumPy, a beat on a loop and a tempo control |
 | <img src=".media/earthquakes-today/thumb.png" width="120" alt="">    | [Earthquakes today](earthquakes-today)              | The USGS live quake feed on a map: filter, tap a quake for details      |
 | <img src=".media/face-detection/thumb.png" width="120" alt="">       | [Face detection](face-detection)                    | OpenCV's YuNet boxes every face in a photo, then blurs them, on device  |
+| <img src=".media/falling-sand/thumb.png" width="120" alt="">         | [Falling sand](falling-sand)                        | Pour rainbow sand that piles up, every grain moved at once by NumPy     |
 | <img src=".media/flip-cards/thumb.png" width="120" alt="">           | [Flip cards](flip-cards)                            | Flashcards that flip in 3D with a Matrix4 perspective transform         |
 | <img src=".media/fractal-tree/thumb.png" width="120" alt="">         | [Fractal tree](fractal-tree)                        | A fractal tree grown by recursion, with wind, seasons and new trees     |
 | <img src=".media/game-of-life/thumb.png" width="120" alt="">         | [Game of Life](game-of-life)                        | Conway's Game of Life in NumPy, drawn with Canvas Points; tap and Play  |
