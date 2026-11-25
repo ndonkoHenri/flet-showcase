@@ -1,0 +1,15 @@
+[project]
+name = "search-bar"
+version = "1.0.0"
+description = "Search a list of Python packages with a SearchBar whose suggestions filter as you type."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.2"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Package search"
