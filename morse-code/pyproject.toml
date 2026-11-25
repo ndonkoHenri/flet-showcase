@@ -1,0 +1,17 @@
+[project]
+name = "morse-code"
+version = "1.0.0"
+description = "Type a message and see and hear it in Morse code, or key your own and watch it decoded."
+requires-python = ">=3.11"
+dependencies = [
+    "flet==1.1.2",
+    "flet-audio==1.1.2",
+    "numpy==2.4.6"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Morse code"
