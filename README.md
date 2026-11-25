@@ -66,6 +66,7 @@ running and links to the docs for everything it uses.
 | <img src=".media/speed-dial/thumb.png" width="120" alt="">           | [Speed dial](speed-dial)                            | A + button that fans out into labeled actions, with a staggered motion  |
 | <img src=".media/spin-the-wheel/thumb.png" width="120" alt="">       | [Spin the wheel](spin-the-wheel)                    | An animated wheel of names, with ticks made in Python with NumPy        |
 | <img src=".media/spirograph/thumb.png" width="120" alt="">           | [Spirograph](spirograph)                            | A glowing spirograph drawn with NumPy; sliders, colors and stacking     |
+| <img src=".media/sql-on-your-phone/thumb.png" width="120" alt="">    | [SQL on your phone](sql-on-your-phone)              | Run SQL over a million rows or your own CSV with polars                 |
 | <img src=".media/sticker-gestures/thumb.png" width="120" alt="">     | [Sticker gestures](sticker-gestures)                | Drag, pinch and twist stickers with one scale handler                   |
 | <img src=".media/stopwatch/thumb.png" width="120" alt="">            | [Stopwatch](stopwatch)                              | A stopwatch with laps, its fastest and slowest lap in color             |
 | <img src=".media/swipe-to-dismiss/thumb.png" width="120" alt="">     | [Swipe to dismiss](swipe-to-dismiss)                | Swipe emails away to archive or delete them, with undo                  |

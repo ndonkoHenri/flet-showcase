@@ -1,0 +1,17 @@
+[project]
+name = "sql-on-your-phone"
+version = "1.0.0"
+description = "Run SQL over a million made-up sales, or your own CSV, with polars' SQLContext."
+requires-python = ">=3.11"
+dependencies = [
+    "flet==1.1.2",
+    "numpy==2.4.6",
+    "polars==1.33.0"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "SQL on your phone"
