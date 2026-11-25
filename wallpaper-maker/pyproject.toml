@@ -1,0 +1,21 @@
+[project]
+name = "wallpaper-maker"
+version = "1.0.0"
+description = "Paint wallpapers with NumPy and Pillow, and set one as the Android home or lock screen."
+requires-python = ">=3.11"
+dependencies = [
+    "flet==1.1.2",
+    "numpy==2.4.6",
+    "pillow==12.2.0",
+    "pyjnius==1.7.0; platform_system == 'Android'"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Wallpaper maker"
+
+[tool.flet.android.permission]
+"android.permission.SET_WALLPAPER" = true
