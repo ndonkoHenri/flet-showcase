@@ -54,6 +54,7 @@ running and links to the docs for everything it uses.
 | <img src=".media/phone-sensors/thumb.png" width="120" alt="">        | [Phone sensors](phone-sensors)                      | Every Android sensor via pyjnius, plus a live level and compass         |
 | <img src=".media/photo-filters/thumb.png" width="120" alt="">        | [Photo filters](photo-filters)                      | Pencil, cartoon, neon and vintage filters with OpenCV, on the phone     |
 | <img src=".media/photo-labels/thumb.png" width="120" alt="">         | [Photo labels](photo-labels)                        | MobileNetV2 names what's in a photo, on device, top 3 as growing bars   |
+| <img src=".media/photo-palette/thumb.png" width="120" alt="">        | [Photo palette](photo-palette)                      | A photo's main colors by NumPy k-means; tap one to copy its hex         |
 | <img src=".media/planes-overhead/thumb.png" width="120" alt="">      | [Planes overhead](planes-overhead)                  | Every plane near a city, live from adsb.lol, gliding on a flet-map      |
 | <img src=".media/pose-estimation/thumb.png" width="120" alt="">      | [Pose estimation](pose-estimation)                  | An on-device AI model draws a skeleton on people in photos              |
 | <img src=".media/pull-to-refresh/thumb.png" width="120" alt="">      | [Pull to refresh](pull-to-refresh)                  | Pull a list down to load new items; a Refresh button on desktop and web |

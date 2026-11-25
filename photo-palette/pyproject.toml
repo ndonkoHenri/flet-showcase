@@ -1,0 +1,17 @@
+[project]
+name = "photo-palette"
+version = "1.0.0"
+description = "The main colors of a photo, found by k-means in NumPy; tap a color to copy its hex code."
+requires-python = ">=3.11"
+dependencies = [
+    "flet==1.1.2",
+    "numpy==2.4.6",
+    "pillow==12.2.0"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Photo palette"
