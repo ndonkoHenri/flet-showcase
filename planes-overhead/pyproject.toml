@@ -1,0 +1,30 @@
+[project]
+name = "planes-overhead"
+version = "1.0.0"
+description = "Every plane in the air near a city, live from adsb.lol on a map, gliding between updates."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.2",
+    "flet-geolocator==1.1.2",
+    "flet-map==1.1.2"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Planes overhead"
+
+[tool.flet.android.permission]
+"android.permission.ACCESS_FINE_LOCATION" = true
+"android.permission.ACCESS_COARSE_LOCATION" = true
+
+[tool.flet.ios.info]
+NSLocationWhenInUseUsageDescription = "Planes overhead shows the planes flying near you."
+
+[tool.flet.macos.info]
+NSLocationUsageDescription = "Planes overhead shows the planes flying near you."
+
+[tool.flet.macos.entitlement]
+"com.apple.security.personal-information.location" = true
