@@ -1,0 +1,15 @@
+[project]
+name = "animated-switcher"
+version = "1.0.0"
+description = "Swap photo, weather, profile and number cards with a fade, scale or rotation."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.2"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Animated switcher"
