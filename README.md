@@ -15,6 +15,7 @@ running and links to the docs for everything it uses.
 | <img src=".media/autocomplete/thumb.png" width="120" alt="">         | [AutoComplete](autocomplete)                        | A trip form whose AutoComplete fields suggest airports as you type      |
 | <img src=".media/bar-and-pie-charts/thumb.png" width="120" alt="">   | [Bar and pie charts](bar-and-pie-charts)            | Bar and pie charts that glide to new data; tap a bar or a slice         |
 | <img src=".media/barcode-scanner/thumb.png" width="120" alt="">      | [Barcode scanner](barcode-scanner)                  | pyzbar reads barcodes and QR codes in a photo; copy or open each one    |
+| <img src=".media/boids-flock/thumb.png" width="120" alt="">          | [Boids flock](boids-flock)                          | 150 birds flock from three NumPy rules; tap the sky to scare them       |
 | <img src=".media/calculator/thumb.png" width="120" alt="">           | [Calculator](calculator)                            | A keypad built from a list, Decimal math, history and keyboard          |
 | <img src=".media/csv-to-chart/thumb.png" width="120" alt="">         | [CSV to chart](csv-to-chart)                        | Read a CSV with pandas; the bar chart animates to each groupby          |
 | <img src=".media/cut-out-background/thumb.png" width="120" alt="">   | [Cut out the background](cut-out-background)        | On-device AI cuts the subject out of a photo onto a new color           |
