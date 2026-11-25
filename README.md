@@ -55,6 +55,7 @@ running and links to the docs for everything it uses.
 | <img src=".media/sliding-puzzle/thumb.png" width="120" alt="">       | [Sliding puzzle](sliding-puzzle)                    | A 15 puzzle with gliding tiles and an IDA* solver in plain Python       |
 | <img src=".media/speed-dial/thumb.png" width="120" alt="">           | [Speed dial](speed-dial)                            | A + button that fans out into labeled actions, with a staggered motion  |
 | <img src=".media/spin-the-wheel/thumb.png" width="120" alt="">       | [Spin the wheel](spin-the-wheel)                    | An animated wheel of names, with ticks made in Python with NumPy        |
+| <img src=".media/spirograph/thumb.png" width="120" alt="">           | [Spirograph](spirograph)                            | A glowing spirograph drawn with NumPy; sliders, colors and stacking     |
 | <img src=".media/swipe-to-dismiss/thumb.png" width="120" alt="">     | [Swipe to dismiss](swipe-to-dismiss)                | Swipe emails away to archive or delete them, with undo                  |
 | <img src=".media/tilt-game/thumb.png" width="120" alt="">            | [Tilt game](tilt-game)                              | Tilt the phone to roll a ball over the stars; arrow keys on desktop     |
 | <img src=".media/tonights-sky/thumb.png" width="120" alt="">         | [Tonight's sky](tonights-sky)                       | Tonight's sunset, Moon phase and planets where you are, with astropy    |
