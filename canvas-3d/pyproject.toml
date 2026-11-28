@@ -1,0 +1,16 @@
+[project]
+name = "canvas-3d"
+version = "1.0.0"
+description = "A shaded torus, cube or sphere spinning on a 2D Canvas, with the 3D math in NumPy."
+requires-python = ">=3.11"
+dependencies = [
+    "flet==1.1.2",
+    "numpy==2.4.6"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "3D canvas"

@@ -8,6 +8,7 @@ running and links to the docs for everything it uses.
 
 |                                                                      | App                                                 | What it shows                                                           |
 |----------------------------------------------------------------------|-----------------------------------------------------|-------------------------------------------------------------------------|
+| <img src=".media/canvas-3d/thumb.png" width="120" alt="">            | [3D on a 2D Canvas](canvas-3d)                      | A shaded 3D torus, cube or sphere on a 2D Canvas, NumPy math            |
 | <img src=".media/animated-line-chart/thumb.png" width="120" alt="">  | [Animated line chart](animated-line-chart)          | A line chart that grows month by month, with a dashed comparison line   |
 | <img src=".media/app-version/thumb.png" width="120" alt="">          | [App version](app-version)                          | An About screen that reads its own version, build and device info       |
 | <img src=".media/autocomplete/thumb.png" width="120" alt="">         | [AutoComplete](autocomplete)                        | A trip form whose AutoComplete fields suggest airports as you type      |
