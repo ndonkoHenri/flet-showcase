@@ -1,0 +1,17 @@
+[project]
+name = "text-to-speech"
+version = "1.0.0"
+description = "Read a sentence out loud with the phone's own speech engine, from Python with pyjnius and pyobjus."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.2",
+    "pyjnius==1.7.0; platform_system == 'Android'",
+    "pyobjus==1.2.4; platform_system == 'iOS'"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Text to speech"
