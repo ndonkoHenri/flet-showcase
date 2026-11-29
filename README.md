@@ -60,6 +60,7 @@ running and links to the docs for everything it uses.
 | <img src=".media/tonights-sky/thumb.png" width="120" alt="">         | [Tonight's sky](tonights-sky)                       | Tonight's sunset, Moon phase and planets where you are, with astropy    |
 | <img src=".media/unit-converter/thumb.png" width="120" alt="">       | [Unit converter](unit-converter)                    | Convert units as you type, swap them, tap common conversions            |
 | <img src=".media/video-playlist/thumb.png" width="120" alt="">       | [Video playlist](video-playlist)                    | A video player whose playlist follows what's playing; skip intros       |
+| <img src=".media/wallet-cards/thumb.png" width="120" alt="">         | [Wallet cards](wallet-cards)                        | A stack of cards that fans out and slides into place, animated by Flet  |
 | <img src=".media/wallpaper-maker/thumb.png" width="120" alt="">      | [Wallpaper maker](wallpaper-maker)                  | Python paints generative wallpapers and sets one on Android             |
 | <img src=".media/wheel-time-picker/thumb.png" width="120" alt="">    | [Wheel time picker](wheel-time-picker)              | Set an alarm with iOS-style wheels, then switch, change or delete it    |
 
