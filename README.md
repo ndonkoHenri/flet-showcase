@@ -34,6 +34,7 @@ running and links to the docs for everything it uses.
 | <img src=".media/qr-code-maker/thumb.png" width="120" alt="">        | [Make a QR code](qr-code-maker)                     | A QR code for a link, Wi-Fi or contact, redrawn as you type, with segno |
 | <img src=".media/map-tour/thumb.png" width="120" alt="">             | [Map tour](map-tour)                                | Pins, a growing route and flights between stops on an OpenStreetMap     |
 | <img src=".media/matplotlib-charts/thumb.png" width="120" alt="">    | [Matplotlib charts](matplotlib-charts)              | A live matplotlib figure that redraws as you drag sliders, with zoom    |
+| <img src=".media/maze-solver/thumb.png" width="120" alt="">          | [Maze solver](maze-solver)                          | A DFS carves a maze on a Canvas, A* finds the shortest path             |
 | <img src=".media/morse-code/thumb.png" width="120" alt="">           | [Morse code](morse-code)                            | Type text to see and hear Morse code, or key your own and decode it     |
 | <img src=".media/native-apis/thumb.png" width="120" alt="">          | [Native device info](native-apis)                   | Read the phone's model, OS and battery from Java and Objective-C        |
 | <img src=".media/notification-actions/thumb.png" width="120" alt=""> | [Notification action buttons](notification-actions) | Buttons in a notification that call your Python code                    |
