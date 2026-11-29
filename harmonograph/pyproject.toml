@@ -1,0 +1,16 @@
+[project]
+name = "harmonograph"
+version = "1.0.0"
+description = "A harmonograph: two damped pendulums move a pen, NumPy computes the path, a Flet Canvas draws the ink."
+requires-python = ">=3.11"
+dependencies = [
+    "flet==1.1.2",
+    "numpy==2.4.6"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Harmonograph"
