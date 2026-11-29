@@ -1,0 +1,16 @@
+[project]
+name = "signature-pad"
+version = "1.0.0"
+description = "Sign with your finger or the mouse, with ink that follows your speed, and save it as a PNG."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.2",
+    "pillow==12.2.0"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Signature pad"
