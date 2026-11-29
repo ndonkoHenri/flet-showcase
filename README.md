@@ -68,6 +68,7 @@ running and links to the docs for everything it uses.
 | <img src=".media/shimmer-loading/thumb.png" width="120" alt="">      | [Shimmer loading](shimmer-loading)                  | Shimmering placeholders while a feed loads, then the real cards fade in |
 | <img src=".media/signature-pad/thumb.png" width="120" alt="">        | [Signature pad](signature-pad)                      | Speed-sensitive ink on a Canvas, saved as a trimmed transparent PNG     |
 | <img src=".media/sliding-puzzle/thumb.png" width="120" alt="">       | [Sliding puzzle](sliding-puzzle)                    | A 15 puzzle with gliding tiles and an IDA* solver in plain Python       |
+| <img src=".media/solar-system/thumb.png" width="120" alt="">         | [Solar system](solar-system)                        | Eight planets at their real orbital periods, scrubbed 1900 to 2200      |
 | <img src=".media/speed-dial/thumb.png" width="120" alt="">           | [Speed dial](speed-dial)                            | A + button that fans out into labeled actions, with a staggered motion  |
 | <img src=".media/spin-the-wheel/thumb.png" width="120" alt="">       | [Spin the wheel](spin-the-wheel)                    | An animated wheel of names, with ticks made in Python with NumPy        |
 | <img src=".media/spirograph/thumb.png" width="120" alt="">           | [Spirograph](spirograph)                            | A glowing spirograph drawn with NumPy; sliders, colors and stacking     |
