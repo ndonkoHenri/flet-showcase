@@ -1,0 +1,21 @@
+[project]
+name = "phone-sensors"
+version = "1.0.0"
+description = "List every sensor in an Android phone with pyjnius, and read the main ones live with Flet's sensor services."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.2"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Phone sensors"
+
+[tool.flet.android]
+dependencies = ["pyjnius==1.7.0"]  # the Flet build of pyjnius
+
+[tool.flet.ios.info]
+NSMotionUsageDescription = "The app shows the air pressure and altitude from the barometer."

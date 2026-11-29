@@ -45,6 +45,7 @@ running and links to the docs for everything it uses.
 | <img src=".media/offline-chat/thumb.png" width="120" alt="">         | [Offline AI chat](offline-chat)                     | Chat with an LLM that runs on the phone, offline after one download     |
 | <img src=".media/open-links/thumb.png" width="120" alt="">           | [Open links](open-links)                            | Open links in-app or in the browser, and check which ones can open      |
 | <img src=".media/password-generator/thumb.png" width="120" alt="">   | [Password generator](password-generator)            | Strong passwords and passphrases with secrets, and a crack-time meter   |
+| <img src=".media/phone-sensors/thumb.png" width="120" alt="">        | [Phone sensors](phone-sensors)                      | Every Android sensor via pyjnius, plus a live level and compass         |
 | <img src=".media/photo-filters/thumb.png" width="120" alt="">        | [Photo filters](photo-filters)                      | Pencil, cartoon, neon and vintage filters with OpenCV, on the phone     |
 | <img src=".media/photo-labels/thumb.png" width="120" alt="">         | [Photo labels](photo-labels)                        | MobileNetV2 names what's in a photo, on device, top 3 as growing bars   |
 | <img src=".media/planes-overhead/thumb.png" width="120" alt="">      | [Planes overhead](planes-overhead)                  | Every plane near a city, live from adsb.lol, gliding on a flet-map      |
