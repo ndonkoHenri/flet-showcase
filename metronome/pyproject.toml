@@ -1,0 +1,17 @@
+[project]
+name = "metronome"
+version = "1.0.0"
+description = "A metronome whose clicks are made in Python with NumPy, with a pendulum that swings in time."
+requires-python = ">=3.11"
+dependencies = [
+    "flet==1.1.2",
+    "flet-audio==1.1.2",
+    "numpy==2.4.6"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Metronome"
