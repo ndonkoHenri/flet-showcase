@@ -1,0 +1,15 @@
+[project]
+name = "sticker-gestures"
+version = "1.0.0"
+description = "Drag, pinch and twist stickers on a photo with one GestureDetector's scale events."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.2"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Sticker studio"
