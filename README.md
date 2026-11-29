@@ -29,6 +29,7 @@ running and links to the docs for everything it uses.
 | <img src=".media/face-detection/thumb.png" width="120" alt="">       | [Face detection](face-detection)                    | OpenCV's YuNet boxes every face in a photo, then blurs them, on device  |
 | <img src=".media/fractal-tree/thumb.png" width="120" alt="">         | [Fractal tree](fractal-tree)                        | A fractal tree grown by recursion, with wind, seasons and new trees     |
 | <img src=".media/game-of-life/thumb.png" width="120" alt="">         | [Game of Life](game-of-life)                        | Conway's Game of Life in NumPy, drawn with Canvas Points; tap and Play  |
+| <img src=".media/hacker-news/thumb.png" width="120" alt="">          | [Hacker News](hacker-news)                          | Top 30 stories at once with asyncio, threads and pull to refresh        |
 | <img src=".media/hero-animation/thumb.png" width="120" alt="">       | [Hero animation](hero-animation)                    | A photo flies from a grid into its own page and back                    |
 | <img src=".media/implicit-animations/thumb.png" width="120" alt="">  | [Implicit animations](implicit-animations)          | Size, color, fade, spin, slide and zoom that animate with your curve    |
 | <img src=".media/iss-tracker/thumb.png" width="120" alt="">          | [ISS tracker](iss-tracker)                          | The space station live on a map, every second, with its trail           |
