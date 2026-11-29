@@ -1,0 +1,18 @@
+[project]
+name = "csv-to-chart"
+version = "1.0.0"
+description = "Read a CSV with pandas and regroup it with a tap: the same bar chart animates to each answer."
+requires-python = ">=3.11"
+dependencies = [
+    "flet==1.1.2",
+    "flet-charts==1.1.2",
+    "numpy==2.4.6",
+    "pandas==3.0.3"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "CSV to chart"

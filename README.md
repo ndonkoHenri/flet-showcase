@@ -16,6 +16,7 @@ running and links to the docs for everything it uses.
 | <img src=".media/bar-and-pie-charts/thumb.png" width="120" alt="">   | [Bar and pie charts](bar-and-pie-charts)            | Bar and pie charts that glide to new data; tap a bar or a slice         |
 | <img src=".media/barcode-scanner/thumb.png" width="120" alt="">      | [Barcode scanner](barcode-scanner)                  | pyzbar reads barcodes and QR codes in a photo; copy or open each one    |
 | <img src=".media/calculator/thumb.png" width="120" alt="">           | [Calculator](calculator)                            | A keypad built from a list, Decimal math, history and keyboard          |
+| <img src=".media/csv-to-chart/thumb.png" width="120" alt="">         | [CSV to chart](csv-to-chart)                        | Read a CSV with pandas; the bar chart animates to each groupby          |
 | <img src=".media/cut-out-background/thumb.png" width="120" alt="">   | [Cut out the background](cut-out-background)        | On-device AI cuts the subject out of a photo onto a new color           |
 | <img src=".media/desktop-menus/thumb.png" width="120" alt="">        | [Desktop menus](desktop-menus)                      | File, Edit and View menus, shortcuts and a right-click menu on a note   |
 | <img src=".media/digit-recognizer/thumb.png" width="120" alt="">     | [Digit recognizer](digit-recognizer)                | Draw a digit; scikit-learn trains on the device and guesses it          |
