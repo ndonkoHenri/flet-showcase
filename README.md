@@ -50,6 +50,7 @@ running and links to the docs for everything it uses.
 | <img src=".media/search-bar/thumb.png" width="120" alt="">           | [Search bar](search-bar)                            | A SearchBar whose suggestions filter as you type, with recent searches  |
 | <img src=".media/share-sheet/thumb.png" width="120" alt="">          | [Share sheet](share-sheet)                          | Open the native share sheet with text, a link or a generated file       |
 | <img src=".media/shimmer-loading/thumb.png" width="120" alt="">      | [Shimmer loading](shimmer-loading)                  | Shimmering placeholders while a feed loads, then the real cards fade in |
+| <img src=".media/sliding-puzzle/thumb.png" width="120" alt="">       | [Sliding puzzle](sliding-puzzle)                    | A 15 puzzle with gliding tiles and an IDA* solver in plain Python       |
 | <img src=".media/speed-dial/thumb.png" width="120" alt="">           | [Speed dial](speed-dial)                            | A + button that fans out into labeled actions, with a staggered motion  |
 | <img src=".media/spin-the-wheel/thumb.png" width="120" alt="">       | [Spin the wheel](spin-the-wheel)                    | An animated wheel of names, with ticks made in Python with NumPy        |
 | <img src=".media/swipe-to-dismiss/thumb.png" width="120" alt="">     | [Swipe to dismiss](swipe-to-dismiss)                | Swipe emails away to archive or delete them, with undo                  |
