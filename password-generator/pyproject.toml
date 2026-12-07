@@ -1,0 +1,15 @@
+[project]
+name = "password-generator"
+version = "1.0.0"
+description = "Make strong passwords and passphrases with Python's secrets module, and see how long they'd take to crack."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.2"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Password generator"
