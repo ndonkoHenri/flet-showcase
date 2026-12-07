@@ -1,0 +1,16 @@
+[project]
+name = "meme-maker"
+version = "1.0.0"
+description = "Make memes with Pillow: outlined text that shrinks to fit, redrawn while you type."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.2",
+    "pillow==12.2.0"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "Meme maker"
