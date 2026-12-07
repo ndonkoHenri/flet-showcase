@@ -1,0 +1,16 @@
+[project]
+name = "world-clocks"
+version = "1.0.0"
+description = "Analog clocks for the cities you pick, drawn on a Canvas from one shared moment, with a time-travel slider."
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.2",
+    "tzdata==2026.6"
+]
+
+[dependency-groups]
+dev = ["flet-cli==1.1.2", "flet-desktop==1.1.2", "flet-web==1.1.2"]
+
+[tool.flet]
+org = "com.example"
+product = "World clocks"

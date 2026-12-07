@@ -82,6 +82,7 @@ running and links to the docs for everything it uses.
 | <img src=".media/wallet-cards/thumb.png" width="120" alt="">         | [Wallet cards](wallet-cards)                        | A stack of cards that fans out and slides into place, animated by Flet  |
 | <img src=".media/wallpaper-maker/thumb.png" width="120" alt="">      | [Wallpaper maker](wallpaper-maker)                  | Python paints generative wallpapers and sets one on Android             |
 | <img src=".media/wheel-time-picker/thumb.png" width="120" alt="">    | [Wheel time picker](wheel-time-picker)              | Set an alarm with iOS-style wheels, then switch, change or delete it    |
+| <img src=".media/world-clocks/thumb.png" width="120" alt="">         | [World clocks](world-clocks)                        | Live analog clocks for any city, with a time-travel slider              |
 
 ## Run an app
 
